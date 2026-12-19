@@ -4,7 +4,7 @@
 
 package:
   name: r-riingo
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -14,7 +14,7 @@ source:
 
 build:
   noarch: generic
-  number: 4
+  number: 5
 
   rpaths:
     - lib/R/lib/
